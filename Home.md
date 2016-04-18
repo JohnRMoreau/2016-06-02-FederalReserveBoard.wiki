@@ -22,6 +22,13 @@ Additional Materials
 <a name="materials"></a>
 ### Workshop Materials
 
+<a name="data"></a>
+#### Downloading the data
+Download the data for this workshop from [this link]( https://github.com/JohnRMoreau/2016-06-02-FederalReserveBoard/raw/gh-pages/data/gapminder-sql-data.zip). The data includes
+* Messy spreadsheet data - gapminder-messy.xls or gapminder-messy.xlsx
+* Messy data for cleaning in OpenRefine - gapminder-messy-openrefine.csv
+* Clean data for R and SQL - gapminder-FiveYearData.csv
+
 #### About the Data
 In this workshop, we will be using a subset of the [Gapminder](http://www.gapminder.org) dataset. 
 This is world wide statistical data collected and curated to allow for a 'fact based worldview'. 
@@ -42,19 +49,6 @@ and there are some nice summary statistics and visualizations.
 
 There's also a [great TED talk by Hans Rosling](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen?language=en) on this dataset and some awesome statistics.  
 
-<a name="data"></a>
-#### Downloading the data
-Download the data for this workshop from [this link](https://github.com/JohnRMoreau/2016-04-07-FederalReserveBoard/raw/gh-pages/data/gapminder-sql-data.zip). The data includes
-* Messy spreadsheet data - gapminder-messy.xls or gapminder-messy.xlsx
-* Messy data for cleaning in OpenRefine - gapminder-messy-openrefine.csv
-* Clean data for R and SQL - gapminder-FiveYearData.csv
-
-<a name="lessons"></a>
-#### Lesson materials
-* [Spreadsheet lessons](http://johnrmoreau.github.io/spreadsheet-gapminder-lesson)
-* [OpenRefine lessons](http://johnrmoreau.github.io/openrefine-gapminder-lesson)
-* [R lessons](http://tracykteal.github.io/r-novice-gapminder)
-* [SQL lessons](http://johnrmoreau.github.io/sql-gapminder-lesson-DC)
 
 <a name="schedule"></a>
 ### Tentative Schedule
@@ -111,6 +105,15 @@ Graphics and reporting in R<br>
 </table>
 <p> Please note that this schedule may change subject to participant feedback and other factors. 
 </p>
+
+
+<a name="lessons"></a>
+#### Lesson materials
+* [Spreadsheet lessons](http://johnrmoreau.github.io/spreadsheet-gapminder-lesson)
+* [OpenRefine lessons](http://johnrmoreau.github.io/openrefine-gapminder-lesson)
+* [R lessons](http://tracykteal.github.io/r-novice-gapminder)
+* [SQL lessons](http://johnrmoreau.github.io/sql-gapminder-lesson-DC)
+
 
 ## Additional Materials
 
